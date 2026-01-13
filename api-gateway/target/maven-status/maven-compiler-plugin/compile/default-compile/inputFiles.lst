@@ -1,0 +1,4 @@
+/Users/zenb/Downloads/SmartLodge-main/api-gateway/src/main/java/com/example/gateway/ApiGatewayApplication.java
+/Users/zenb/Downloads/SmartLodge-main/api-gateway/src/main/java/com/example/gateway/security/JwtConfig.java
+/Users/zenb/Downloads/SmartLodge-main/api-gateway/src/main/java/com/example/gateway/security/JwtSecretKeyProvider.java
+/Users/zenb/Downloads/SmartLodge-main/api-gateway/src/main/java/com/example/gateway/security/SecurityConfig.java
